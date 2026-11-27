@@ -1,0 +1,6 @@
+Dépose ici (dans le dossier data) ces 4 fichiers, avec ces noms exacts (sans espace avant le point) :
+
+  Projet.db                -> la base SQL créée dans ton notebook Colab (données nettoyées Selenium + table Meteo_brut_table)
+  books_toscrape.xlsx      -> export Web Scraper, Books to Scrape (brut)
+  gaaraas.xlsx             -> export Web Scraper, Gaaraas (brut)
+  dakar_auto_motos.xlsx    -> export Web Scraper, Dakar-Auto motos et scooters (brut)
